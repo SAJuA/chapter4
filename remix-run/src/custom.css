@@ -1,0 +1,53 @@
+:root {
+  --bg: #071627; /* deep navy */
+  --surface: #0f1f2b; /* dark card */
+  --primary: #06b6d4; /* teal */
+  --accent: #ff7a59; /* warm orange */
+  --muted: #94a3b8;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(180deg, var(--bg) 0%, #071a2a 100%);
+  color: #e6f0f6;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+/* Bootstrap overrides */
+.btn-primary {
+  background-color: var(--primary) !important;
+  border-color: transparent !important;
+  color: rgba(3, 7, 12, 0.95) !important;
+}
+
+.btn-primary:hover {
+  background-color: #04a4b5 !important;
+}
+
+.card {
+  background-color: var(--surface) !important;
+  border: 1px solid rgba(255,255,255,0.04) !important;
+}
+
+.navbar, .footer {
+  background-color: transparent !important;
+}
+
+/* Utility helpers used by components */
+.accent {
+  color: var(--accent);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+/* Make images in cards look consistent */
+.product-image {
+  object-fit: cover;
+  width: 100%;
+  height: 220px;
+}

@@ -1,0 +1,24 @@
+Ans.
+
+public class rectangle {
+
+   double length;
+   double breadth;
+
+  public rectangle ( double len , double brd) {
+     length = len;
+     breadth = brd;
+
+   public boolen equals (object obj) {
+    rectangle rec  = (rectangle) obj;
+   if (this. length == rec.length && this.breadth == rec.breadth) {
+  
+     return true;
+     }
+       else {
+      return false;
+    }
+  }
+      public static void main(String [] arg) {
+       rectangle obj1 = new rectangle (10.5 , 23.6);
+       rectangle obj2 = new rectangle (10.5 , 33.6);

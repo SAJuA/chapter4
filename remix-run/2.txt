@@ -1,0 +1,30 @@
+Ans.
+
+ public class Employee {
+  public int empID;
+  Public String empName;
+  Public String empDesg;
+  Public String empDept;
+
+ public Employee()  {
+
+  empID = 2132;
+  empName = "Ajay Shamra";
+  empDesg = "Software Devloper";
+  empDept = "IT";
+ }
+
+ public String toString() {
+  StringBuffer = new StringBuffer();
+  buffer.append("The Employee Details are: \n");
+  buffer.append("The Employee ID: "+ empID+ "\n");
+  buffer.append("The Employee Name: "+ empName+"\n");
+  buffer.append("The Employee Designation: "+ empDesg+"\n");
+  buffer.append("The Employee Department: "+ empDept+"\n");
+  return buffer.toString();
+      }
+ public static void main(String[] args) {
+  Employee oobj = new Employee();
+  System.out.println(eobj);
+      }
+ }
